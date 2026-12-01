@@ -1,6 +1,6 @@
 # 由 arch_lib 维护: 复用 AUR sparkle-bin 结构，pkgver/校验和随上游更新
 pkgname="sparkle-bin"
-pkgver="1.26.10"
+pkgver="1.26.11"
 pkgrel=1
 pkgdesc="Another Mihomo GUI"
 arch=("x86_64" "aarch64")
@@ -16,9 +16,9 @@ license=("GPL-3.0-only")
 # 预编译 Electron 二进制无调试符号，跳过 strip 以免生成无用的 -debug 副包
 options=("!strip")
 source=("https://github.com/xishang0128/sparkle/releases/download/${pkgver}/sparkle-linux-${pkgver}-amd64.deb")
-sha256sums=('e317eff80b36a4ee59d769068415d506e09760bffba18ab690d6cf621f818c98')
+sha256sums=('f3fa79e40a143edcaa59b5e12036ea3702a7519f530c31da519dcf94968be132')
 source_aarch64=("https://github.com/xishang0128/sparkle/releases/download/${pkgver}/sparkle-linux-${pkgver}-arm64.deb")
-sha256sums_aarch64=('66f2e76ddb1ef9a3b205ee8561df74635457cbb36a7b22a23c4d14ad2ba2a6ee')
+sha256sums_aarch64=('04944e48829ad59bb10eb1a339a2a789c3fced8d1afccc407bac7dba11070332')
 
 prepare() {
         if [ "$CARCH" = "aarch64" ]; then
